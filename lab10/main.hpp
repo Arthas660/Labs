@@ -6,7 +6,7 @@ private:
 	double _x{ 0.0 };
 	double _y{ 0.0 };
 public:
-	Vector2D(double x = 0.0, double y = 0.0);
+	explicit Vector2D(double x = 0.0, double y = 0.0);
 	double getX() const;
 	double getY() const;
 	double length() const;
